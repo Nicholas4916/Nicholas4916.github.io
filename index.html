@@ -120,39 +120,79 @@ footer { border-top: 1px solid #dedfdf; padding: 22px 0; color: #606870; font-si
                 </div>
             </div>
         </section>
-        <section id="projects">
-            <h2>Projects</h2>
-            <article class="project">
-                <div class="project-number">01</div>
-                <div class="project-details">
-                    <h3>Small Business Network Infrastructure Lab</h3>
-                    <p class="small">December 2026 · Completed</p>
-                    <p>I built and configured a simulated small business network using Cisco Packet Tracer, connecting six computers across IT, Human Resources and Finance.</p>
-                    <p>I configured three VLANs, DHCP, 802.1Q trunking and inter-VLAN routing. Connectivity tests verified communication between departments, and an extended access control list blocked HR traffic to Finance while allowing HR to communicate with IT.</p>
-                    <figure class="project-photo">
-                        <img src="https://raw.githubusercontent.com/Nicholas4916/small-business-network-lab/main/network-topology.png" alt="Completed Cisco Packet Tracer network topology with three departmental VLANs" loading="lazy">
-                        <figcaption>Completed network topology with three departmental VLANs.</figcaption>
-                    </figure>
-                    <p class="small">Cisco Packet Tracer · Cisco IOS · VLANs · DHCP · IPv4 · ACLs</p>
-                    <a href="https://github.com/Nicholas4916/small-business-network-lab" target="_blank" rel="noopener">View project on GitHub</a>
-                </div>
-            </article>
-            <article class="project">
-                <div class="project-number">02</div>
-                <div>
-                    <h3>Personal portfolio website</h3>
-                    <p>A simple website to introduce myself, share my technical skills and document my progress as a student. Built with HTML and CSS, with a layout that works on phones and computers.</p>
-                    <p class="small">HTML · CSS · GitHub Pages</p>
-                    <a href="https://github.com/Nicholas4916/Nicholas4916.github.io">View source code</a>
-                </div>
-            </article>
-            <h3 class="next-title">What I want to work on next</h3>
-            <p>These are projects I plan to build and document as I continue learning.</p>
-            <ul class="next-projects">
-                <li><strong>Active Directory home lab</strong> — Practice managing users, permissions and virtual machines.</li>
-                <li><strong>Python automation</strong> — Write a script to organize files and automate repetitive tasks.</li>
-            </ul>
-        </section>
+       <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+        <div class="project-number">01</div>
+        <div class="project-details">
+            <h3>Small Business Network Infrastructure Lab</h3>
+            <p class="small">December 2026 · Completed</p>
+
+            <p>I built and configured a simulated small business network using Cisco Packet Tracer, connecting six computers across IT, Human Resources and Finance.</p>
+
+            <p>I configured three VLANs, DHCP, 802.1Q trunking and inter-VLAN routing. An extended access control list restricted unauthorized communication between departments.</p>
+
+            <figure class="project-photo">
+                <img src="network-topology.png" alt="Cisco Packet Tracer network topology" loading="lazy">
+                <figcaption>Completed network topology with three departmental VLANs.</figcaption>
+            </figure>
+
+            <p class="small">Cisco Packet Tracer · Cisco IOS · VLANs · DHCP · IPv4 · ACLs</p>
+
+            <a href="https://github.com/Nicholas4916/small-business-network-lab" target="_blank" rel="noopener">View project on GitHub</a>
+        </div>
+    </article>
+
+    <article class="project">
+        <div class="project-number">02</div>
+        <div class="project-details">
+            <h3>Active Directory Home Lab</h3>
+            <p class="small">December 2026 · Completed</p>
+
+            <p>I built a Windows Server 2025 domain controller and connected a Windows 11 Enterprise workstation to an isolated virtual network using VirtualBox.</p>
+
+            <p>I created six employee accounts across three departments, configured security groups, Group Policy and departmental file permissions, and practiced password resets, account disabling and domain authentication troubleshooting.</p>
+
+            <figure class="project-photo">
+                <img src="01-active-directory-domain-verification.png" alt="Active Directory domain verification using PowerShell" loading="lazy">
+                <figcaption>Active Directory domain verification on DC01.</figcaption>
+            </figure>
+
+            <p class="small">Windows Server 2025 · Active Directory · PowerShell · DNS · Group Policy · NTFS · SMB · VirtualBox</p>
+
+            <a href="https://github.com/Nicholas4916/active-directory-home-lab" target="_blank" rel="noopener">View project on GitHub</a>
+        </div>
+    </article>
+
+    <article class="project">
+        <div class="project-number">03</div>
+        <div class="project-details">
+            <h3>Personal Portfolio Website</h3>
+            <p class="small">December 2026 · Completed</p>
+
+            <p>A personal website showcasing my technical skills, projects, education and professional development. Built using HTML and CSS with a responsive layout for desktop and mobile devices.</p>
+
+            <figure class="project-photo">
+                <img src="Screenshot%202026-12-11%20181034.png" alt="Personal portfolio website homepage" loading="lazy">
+                <figcaption>Personal portfolio homepage.</figcaption>
+            </figure>
+
+            <p class="small">HTML · CSS · GitHub Pages</p>
+
+            <a href="https://github.com/Nicholas4916/Nicholas4916.github.io" target="_blank" rel="noopener">View source code</a>
+        </div>
+    </article>
+
+    <h3 class="next-title">What I want to work on next</h3>
+    <p>These are projects I plan to build and document as I continue learning.</p>
+
+    <ul class="next-projects">
+        <li><strong>Linux Server Administration</strong> — Practice user management, SSH and server configuration.</li>
+        <li><strong>Python Automation</strong> — Automate repetitive IT tasks.</li>
+        <li><strong>SIEM Security Monitoring</strong> — Practice security log analysis and threat detection.</li>
+    </ul>
+</section>
         <section id="skills">
             <h2>Technical skills</h2>
             <p>Topics and tools I've practiced through coursework and hands-on projects.</p>
