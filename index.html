@@ -79,6 +79,11 @@ footer { border-top: 1px solid #dedfdf; padding: 22px 0; color: #606870; font-si
 .community-photo { margin: 20px 0 0; max-width: 500px; }
 .community-photo img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid #dedfdf; }
 .community-photo figcaption { margin-top: 10px; font-size: 14px; color: #606870; }
+.project + .project { margin-top: 16px; }
+.project-details { min-width: 0; flex: 1; }
+.project-photo { margin: 16px 0; max-width: 620px; }
+.project-photo img { display: block; width: 100%; height: auto; border: 1px solid #dedfdf; border-radius: 6px; }
+.project-photo figcaption { margin-top: 8px; font-size: 13px; color: #606870; }
 </style>
 </head>
 <body>
@@ -119,28 +124,42 @@ footer { border-top: 1px solid #dedfdf; padding: 22px 0; color: #606870; font-si
             <h2>Projects</h2>
             <article class="project">
                 <div class="project-number">01</div>
+                <div class="project-details">
+                    <h3>Small Business Network Infrastructure Lab</h3>
+                    <p class="small">December 2026 · Completed</p>
+                    <p>I built and configured a simulated small business network using Cisco Packet Tracer, connecting six computers across IT, Human Resources and Finance.</p>
+                    <p>I configured three VLANs, DHCP, 802.1Q trunking and inter-VLAN routing. Connectivity tests verified communication between departments, and an extended access control list blocked HR traffic to Finance while allowing HR to communicate with IT.</p>
+                    <figure class="project-photo">
+                        <img src="https://raw.githubusercontent.com/Nicholas4916/small-business-network-lab/main/network-topology.png" alt="Completed Cisco Packet Tracer network topology with three departmental VLANs" loading="lazy">
+                        <figcaption>Completed network topology with three departmental VLANs.</figcaption>
+                    </figure>
+                    <p class="small">Cisco Packet Tracer · Cisco IOS · VLANs · DHCP · IPv4 · ACLs</p>
+                    <a href="https://github.com/Nicholas4916/small-business-network-lab" target="_blank" rel="noopener">View project on GitHub</a>
+                </div>
+            </article>
+            <article class="project">
+                <div class="project-number">02</div>
                 <div>
                     <h3>Personal portfolio website</h3>
                     <p>A simple website to introduce myself, share my technical skills and document my progress as a student. Built with HTML and CSS, with a layout that works on phones and computers.</p>
-                    <p class="small">HTML · CSS</p>
-                    <a href="https://github.com/Nicholas4916">GitHub profile</a>
+                    <p class="small">HTML · CSS · GitHub Pages</p>
+                    <a href="https://github.com/Nicholas4916/Nicholas4916.github.io">View source code</a>
                 </div>
             </article>
             <h3 class="next-title">What I want to work on next</h3>
             <p>These are projects I plan to build and document as I continue learning.</p>
             <ul class="next-projects">
-                <li><strong>Network simulation</strong> — Design a small office network using Cisco Packet Tracer.</li>
-                <li><strong>IT home lab</strong> — Practice managing users, permissions and virtual machines.</li>
+                <li><strong>Active Directory home lab</strong> — Practice managing users, permissions and virtual machines.</li>
                 <li><strong>Python automation</strong> — Write a script to organize files and automate repetitive tasks.</li>
             </ul>
         </section>
         <section id="skills">
             <h2>Technical skills</h2>
-            <p>Topics and tools I've been introduced to through coursework and independent learning.</p>
+            <p>Topics and tools I've practiced through coursework and hands-on projects.</p>
             <div class="skill-columns">
                 <div><h3>Programming &amp; web</h3><ul><li>Python</li><li>C++</li><li>HTML &amp; CSS</li></ul></div>
-                <div><h3>IT fundamentals</h3><ul><li>Computer networking</li><li>Linux command line</li><li>Operating systems</li></ul></div>
-                <div><h3>Currently learning</h3><ul><li>Network security</li><li>System administration</li><li>Git &amp; GitHub</li></ul></div>
+                <div><h3>Networking</h3><ul><li>Cisco Packet Tracer &amp; IOS</li><li>IPv4 &amp; subnetting</li><li>VLANs &amp; DHCP</li><li>Routing &amp; switching</li><li>Access control lists</li></ul></div>
+                <div><h3>IT fundamentals</h3><ul><li>Linux command line</li><li>Operating systems</li><li>Network troubleshooting</li><li>Network security fundamentals</li><li>Git &amp; GitHub</li></ul></div>
             </div>
         </section>
         <section id="education">
