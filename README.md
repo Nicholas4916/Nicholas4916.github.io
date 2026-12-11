@@ -5,7 +5,7 @@ A personal portfolio showcasing my technical projects, education, professional e
 
 ## Live Website
 
-[View My Portfolio](https://nicholas4916.github.io/)
+[View My Portfolio](https://nicholas4916.github.io/index.html)
 
 ## Technologies Used
 
