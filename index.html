@@ -13,13 +13,13 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .academic-honor{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:center;gap:13px;margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}.honor-image{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:white}.honor-image img{width:100%;height:auto;display:block}.academic-honor h4{margin:0 0 3px;font-size:.98rem;color:var(--deep);line-height:1.3}.academic-honor p{font-size:.82rem;margin-bottom:5px}.honor-link{font-weight:650;font-size:.83rem}
 .packet-preview{background:#10283d;color:#e4eef7;padding:26px 28px;display:flex;flex-direction:column;gap:8px;justify-content:center;min-height:260px}.packet-heading{font-size:.86rem;font-weight:650;color:#9bc5e7}.packet-preview>strong{font-size:2.3rem;line-height:1.1}.packet-preview>span,.packet-preview>small{font-size:.76rem;color:#b8cce0}.packet-row{display:grid;grid-template-columns:48px 1fr 46px;gap:8px;align-items:center;font-size:.8rem}.packet-row i{height:7px;min-width:2px;background:#79b4e0;border-radius:4px}.packet-row em{font-style:normal;text-align:right;color:#d4e4f2}
-</style>
+.nav-links{gap:15px}.nav-links a[aria-current="page"]{color:#143e63;text-decoration:underline;text-underline-offset:7px}.page-intro{background:#f4f7fa;padding:38px 0;border-bottom:1px solid #dce4eb}.page-intro h1{font-size:clamp(2rem,4vw,3rem)}.page-main{min-height:65vh}.home-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.home-links a{display:block;padding:22px;border:1px solid #dce4eb;border-radius:12px;background:#f4f7fa}.home-links p{font-size:.9rem;margin-top:6px}</style>
 </head>
 <body>
 <header>
 <nav class="wrap nav" aria-label="Main navigation">
-<a class="brand" href="#home"><span class="monogram" aria-hidden="true">ND</span>Nicholas Davis</a>
-<div class="nav-links"><a href="projects.html">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a><a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></div>
+<a class="brand" href="index.html"><span class="monogram" aria-hidden="true">ND</span>Nicholas Davis</a>
+<div class="nav-links"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="experience.html">Experience</a><a href="achievements.html">Achievements</a><a href="contact.html">Contact</a><a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener">Résumé ↗</a></div>
 </nav>
 </header>
 <main id="home">
@@ -37,36 +37,7 @@
 </section>
 <div class="facts"><div class="fact"><strong>3.8 GPA</strong><span>Dean’s List</span></div><div class="fact"><strong>B.S. Information Technology</strong><span>Expected 2029</span></div><div class="fact"><strong>Florida</strong><span>Fort Lauderdale &amp; Tallahassee</span></div></div>
 </div></div>
-<div class="wrap">
-<section class="section" id="skills">
-<div class="section-heading"><div><h2>Technical skills</h2><p>Technologies practiced through coursework and personal labs.</p></div></div>
-<div class="skills-grid">
-<div class="skill-card"><h3>Networking</h3><ul><li>TCP/IP, IPv4 &amp; subnetting</li><li>VLANs, DHCP &amp; DNS</li><li>Routing &amp; switching</li><li>Access control lists</li><li>Cisco Packet Tracer &amp; IOS</li></ul></div>
-<div class="skill-card"><h3>Systems &amp; identity</h3><ul><li>Windows Server 2025</li><li>Active Directory</li><li>Group Policy</li><li>NTFS &amp; SMB permissions</li><li>Ubuntu Server &amp; Linux CLI</li><li>Windows 11 &amp; VirtualBox</li></ul></div>
-<div class="skill-card"><h3>Security &amp; operations</h3><ul><li>Network segmentation</li><li>Access management</li><li>Network troubleshooting</li><li>Wireshark packet analysis</li><li>Linux permissions &amp; groups</li><li>SSH hardening &amp; UFW</li><li>Service &amp; log monitoring</li><li>osTicket &amp; SLA configuration</li></ul></div>
-<div class="skill-card"><h3>Programming &amp; tools</h3><ul><li>C++</li><li>Python (foundational)</li><li>PowerShell (foundational)</li><li>HTML &amp; CSS</li><li>Git &amp; GitHub</li></ul></div>
-</div>
-</section>
-<section class="section" id="experience">
-<div class="section-heading"><h2>Professional experience</h2></div>
-<div class="experience-grid">
-<article class="experience-card"><h3>Metz Culinary Management</h3><p class="role">Catering Associate</p><p class="date">Tallahassee, FL · October 2026 – Present</p><p>Support university catering events, coordinate with staff, maintain sanitation standards, and assist with customer service.</p></article>
-<article class="experience-card"><h3>City of Oakland Park</h3><p class="role">Summer Camp Recreational Aide / Counselor</p><p class="date">Oakland Park, FL · Summer 2026</p><p>Coordinated daily activities, supported safe program operations, worked with team members, and communicated with campers, parents, and staff.</p></article>
-</div>
-</section>
-<section class="section" id="education">
-<div class="section-heading"><h2>Education &amp; involvement</h2></div>
-<div class="education-grid">
-<article class="education-card"><h3>Florida A&amp;M University</h3><p>Bachelor of Science in Information Technology</p><p class="edu-meta">3.8 GPA · Dean’s List · Expected 2029</p><p>Relevant coursework: Computer Networks, Programming Fundamentals (C++), and IT Fundamentals.</p><div class="academic-honor"><a class="honor-image" href="deans-list.webp" target="_blank" rel="noopener" aria-label="Open full Dean’s List recognition letter"><img src="deans-list.webp" alt="Florida A&amp;M University Dean’s List recognition letter dated May 11, 2026" width="648" height="815" loading="lazy"></a><div><h4>Dean’s List</h4><p>Spring 2026 · Office of the Provost</p><a class="honor-link" href="deans-list.webp" target="_blank" rel="noopener">View recognition letter ↗</a></div></div></article>
-<article class="education-card community"><div><h3>Big Brother Little Brother Mentoring Program</h3><p>Campus involvement focused on mentorship, personal development, and community engagement, including an Adopt-A-Road cleanup with Helping Black Communities Unite in November 2026.</p></div><figure><a href="community-service.jpg" target="_blank" rel="noopener"><img src="community-service.jpg" alt="Big Brother Little Brother community service cleanup in Tallahassee"></a><figcaption>Adopt-A-Road · Nov 2026</figcaption></figure></article>
-</div>
-</section>
-<section class="contact" id="contact">
-<div class="contact-panel"><div><h2>Let's connect.</h2><p>Open to Summer 2027 internships in IT infrastructure, networking, systems administration, and cybersecurity.</p><div class="contact-links"><a href="mailto:nicholas3.davis@famu.edu">nicholas3.davis@famu.edu</a><a href="https://www.linkedin.com/in/nicholas-davis3/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Nicholas4916" target="_blank" rel="noopener">GitHub</a></div></div><a class="btn" href="mailto:nicholas3.davis@famu.edu">Get in touch</a></div>
-</section>
-</div>
-</main>
-<footer><div class="wrap footer-row"><span>© 2026 Nicholas Davis</span><a href="#home">Back to top ↑</a></div></footer>
-<script>if(location.hash==='#projects') location.replace('projects.html')</script></body>
+<div class="wrap"><section class="section"><div class="section-heading"><h2>Explore my portfolio</h2></div><div class="home-links"><a href="about.html"><h3>About ↗</h3><p>Education and campus involvement</p></a><a href="projects.html"><h3>Projects ↗</h3><p>Hands-on technical labs</p></a><a href="skills.html"><h3>Skills ↗</h3><p>Technologies and tools</p></a><a href="experience.html"><h3>Experience ↗</h3><p>Professional background</p></a><a href="achievements.html"><h3>Achievements ↗</h3><p>Academic recognition</p></a><a href="contact.html"><h3>Contact ↗</h3><p>Get in touch</p></a></div></section></div></main><footer><div class="wrap footer-row"><span>© 2026 Nicholas Davis</span><a href="#home">Back to top ↑</a></div></footer>
+<script>const redirects={projects:'projects.html',skills:'skills.html',experience:'experience.html',education:'about.html',contact:'contact.html',about:'about.html'};if(redirects[location.hash.slice(1)])location.replace(redirects[location.hash.slice(1)]);</script></body>
 </html>
 
